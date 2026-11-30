@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Filipe Santos — Desenvolvedor .NET · C# · SQL Server · Disponível para trabalho remoto" width="100%">
+  <img src="assets/banner.svg" alt="Filipe Santos — Desenvolvedor .NET · C# · SQL Server" width="100%">
 </p>
 
 <p align="center">
