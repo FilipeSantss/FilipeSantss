@@ -8,30 +8,30 @@
   <img src="https://img.shields.io/badge/Local-Carinhanha%2C%20BA-0b1324?style=for-the-badge&labelColor=334155" alt="Carinhanha, BA">
 </p>
 
-## 👋 Sobre mim
+##  Sobre mim
 
 Sou desenvolvedor **.NET**, formado em **Análise e Desenvolvimento de Sistemas**. Trabalho no desenvolvimento e na manutenção de um **sistema corporativo de saúde ocupacional e RH**, com C#, ASP.NET, Entity Framework e SQL Server.
 
 Gosto de pegar uma regra de negócio confusa, entender de verdade o que ela pede e transformar isso em código **confiável e fácil de manter** — seja numa funcionalidade nova ou num sistema legado que precisa de cuidado.
 
-## 💼 O que faço hoje
+##  O que faço hoje
 
 **Desenvolvedor .NET** · Autônomo · *jul/2025 – atual*<br>
 Sistema corporativo de saúde ocupacional e RH
 
-- 🧩 Desenvolvo funcionalidades de **ponta a ponta**: banco de dados, regras de negócio e interface.
-- 🩺 Criei o **módulo de cadastro de médicos**, com consulta à base do **CFM**, ações em lote e **log de auditoria**.
-- 📋 Implemento regras de negócio e filtros nos módulos de **atestados, exames, CIPA e eSocial**.
-- 🔌 Faço ajustes em **API de integração** e em **microsserviço .NET**.
-- 🐞 Investigo e corrijo bugs, com entregas via **pull request** e validação junto ao **QA**.
+-  Desenvolvo funcionalidades de **ponta a ponta**: banco de dados, regras de negócio e interface.
+-  Criei o **módulo de cadastro de médicos**, com consulta à base do **CFM**, ações em lote e **log de auditoria**.
+-  Implemento regras de negócio e filtros nos módulos de **atestados, exames, CIPA e eSocial**.
+-  Faço ajustes em **API de integração** e em **microsserviço .NET**.
+-  Investigo e corrijo bugs, com entregas via **pull request** e validação junto ao **QA**.
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 <p align="center">
   <img src="assets/stack.svg" alt="Back-end: C#, .NET, ASP.NET Core, ASP.NET WebForms, Entity Framework, arquitetura em camadas. Banco de dados: SQL Server, T-SQL, modelagem relacional. Front-end: JavaScript, jQuery, HTML, CSS. Integração: APIs REST, Web Services ASMX, microsserviços .NET. Ferramentas: Git, Azure DevOps, pull requests, Visual Studio." width="100%">
 </p>
 
-## 🚀 Projetos
+##  Projetos
 
 > Em breve: estou preparando projetos públicos para mostrar aqui. 🔨
 
@@ -50,7 +50,7 @@ Sistema corporativo de saúde ocupacional e RH
 **Tecnologia em Análise e Desenvolvimento de Sistemas** · 2023 – 2025<br>
 Universidade Pitágoras Unopar Anhanguera · Guanambi, BA
 
-## 🤝 Como eu trabalho
+##  Como eu trabalho
 
 - Manutenção de **sistemas legados** sem medo
 - Investigação de bugs até achar a **causa**, não só o sintoma
