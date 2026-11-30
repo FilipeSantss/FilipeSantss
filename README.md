@@ -16,9 +16,6 @@
 - Manutenção de **sistemas legados**, correção de bugs e entregas via **pull request** com o QA
 - Formado em **Análise e Desenvolvimento de Sistemas** (2023 – 2025)
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=FilipeSantss&show_icons=true&locale=pt-br&count_private=true&custom_title=Estat%C3%ADsticas%20no%20GitHub&bg_color=0d2236&title_color=e6f4ff&icon_color=7dd3fc&text_color=cbd5e1&ring_color=7dd3fc&border_color=1f6f99&border_radius=8" alt="Estatísticas do Filipe no GitHub"></p>
-
 #### Tecnologias com que trabalho
 
 ![C#](https://img.shields.io/badge/C%23-68217A?style=flat)
