@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/filipe-santos-6a3643292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/filipe__ssantos/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" height="20"></a>  
   <img src="https://img.shields.io/badge/Dispon%C3%ADvel%20para%20remoto-0f766e?style=flat" alt="Disponível para remoto">  
 </p>
 
