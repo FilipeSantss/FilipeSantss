@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/filipe-santos-6a3643292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"></a>
   <a href="mailto:soaresfilipe926@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat&logo=gmail&logoColor=white" alt="E-mail"></a>
   <img src="https://img.shields.io/badge/Dispon%C3%ADvel%20para%20remoto-0f766e?style=flat" alt="Disponível para remoto">
   <img src="https://img.shields.io/badge/Carinhanha%2C%20BA-334155?style=flat" alt="Carinhanha, BA">
