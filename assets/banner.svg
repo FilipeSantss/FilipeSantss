@@ -1,11 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Desenvolvedor .NET — transformo regras de negócio em código fácil de manter. C#, ASP.NET, Entity Framework e SQL Server. Disponível para trabalho remoto.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Desenvolvedor .NET — transformo regras de negócio em código fácil de manter. C#, ASP.NET, Entity Framework e SQL Server. Disponível para remoto.">
   <title>Desenvolvedor .NET — transformo regras de negócio em código fácil de manter</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070d1a"/>
-      <stop offset="0.6" stop-color="#0b1e33"/>
-      <stop offset="1" stop-color="#10304a"/>
-    </linearGradient>
     <linearGradient id="destaque" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#7dd3fc"/>
       <stop offset="0.5" stop-color="#a78bfa"/>
@@ -14,11 +9,11 @@
       <animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
     <radialGradient id="orbe1" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.16"/>
       <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="orbe2" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.14"/>
       <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="varredura" x1="0" y1="0" x2="1" y2="0">
@@ -27,96 +22,103 @@
       <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
     </linearGradient>
     <pattern id="pontos" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.06"/>
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.045"/>
     </pattern>
-    <clipPath id="borda"><rect width="1200" height="340" rx="18"/></clipPath>
+    <clipPath id="janela"><rect x="1" y="1" width="1198" height="338" rx="16"/></clipPath>
 
     <!-- Máscaras de "digitação" de cada linha do código -->
-    <clipPath id="d1"><rect x="676" y="96" height="28" width="0"><animate attributeName="width" from="0" to="460" begin="0.9s" dur="0.45s" fill="freeze"/></rect></clipPath>
-    <clipPath id="d2"><rect x="676" y="124" height="26" width="0"><animate attributeName="width" from="0" to="460" begin="1.35s" dur="0.15s" fill="freeze"/></rect></clipPath>
-    <clipPath id="d3"><rect x="676" y="150" height="26" width="0"><animate attributeName="width" from="0" to="460" begin="1.5s" dur="0.5s" fill="freeze"/></rect></clipPath>
-    <clipPath id="d4"><rect x="676" y="176" height="26" width="0"><animate attributeName="width" from="0" to="460" begin="2.0s" dur="0.45s" fill="freeze"/></rect></clipPath>
-    <clipPath id="d5"><rect x="676" y="202" height="26" width="0"><animate attributeName="width" from="0" to="460" begin="2.45s" dur="0.3s" fill="freeze"/></rect></clipPath>
-    <clipPath id="d6"><rect x="676" y="228" height="26" width="0"><animate attributeName="width" from="0" to="460" begin="2.75s" dur="0.15s" fill="freeze"/></rect></clipPath>
-    <clipPath id="d7"><rect x="676" y="254" height="28" width="0"><animate attributeName="width" from="0" to="460" begin="2.9s" dur="0.4s" fill="freeze"/></rect></clipPath>
+    <clipPath id="d1"><rect x="588" y="92" height="32" width="0"><animate attributeName="width" from="0" to="600" begin="0.9s" dur="0.45s" fill="freeze"/></rect></clipPath>
+    <clipPath id="d2"><rect x="588" y="124" height="30" width="0"><animate attributeName="width" from="0" to="600" begin="1.35s" dur="0.15s" fill="freeze"/></rect></clipPath>
+    <clipPath id="d3"><rect x="588" y="154" height="30" width="0"><animate attributeName="width" from="0" to="600" begin="1.5s" dur="0.55s" fill="freeze"/></rect></clipPath>
+    <clipPath id="d4"><rect x="588" y="184" height="30" width="0"><animate attributeName="width" from="0" to="600" begin="2.05s" dur="0.45s" fill="freeze"/></rect></clipPath>
+    <clipPath id="d5"><rect x="588" y="214" height="30" width="0"><animate attributeName="width" from="0" to="600" begin="2.5s" dur="0.3s" fill="freeze"/></rect></clipPath>
+    <clipPath id="d6"><rect x="588" y="244" height="30" width="0"><animate attributeName="width" from="0" to="600" begin="2.8s" dur="0.15s" fill="freeze"/></rect></clipPath>
+    <clipPath id="d7"><rect x="588" y="274" height="32" width="0"><animate attributeName="width" from="0" to="600" begin="2.95s" dur="0.4s" fill="freeze"/></rect></clipPath>
 
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
       .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace; }
       .entra { opacity: 0; animation: entra .7s ease-out forwards; }
-      .cursor { opacity: 0; animation: aparece 0s 3.3s forwards, pisca 1s 3.3s steps(1) infinite; }
-      .ok { opacity: 0; animation: entra .5s 3.5s ease-out forwards; }
-      .pulso { transform-origin: 86px 289px; animation: pulso 2s ease-out infinite; }
-      .flutua { animation: flutua 7s ease-in-out infinite; }
+      .cursor { opacity: 0; animation: aparece 0s 3.35s forwards, pisca 1s 3.35s steps(1) infinite; }
+      .ok { opacity: 0; animation: entra .5s 3.55s ease-out forwards; }
+      .pulso { transform-origin: 74px 278px; animation: pulso 2s ease-out infinite; }
       @keyframes entra { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
       @keyframes aparece { to { opacity: 1; } }
       @keyframes pisca { 50% { opacity: 0; } }
       @keyframes pulso { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(2.8); opacity: 0; } }
-      @keyframes flutua { 50% { transform: translateY(-7px); } }
       @media (prefers-reduced-motion: reduce) {
         .entra, .ok, .cursor { animation: none; opacity: 1; }
-        .pulso, .flutua { animation: none; }
+        .pulso { animation: none; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#borda)">
-    <!-- Fundo -->
-    <rect width="1200" height="340" fill="url(#bg)"/>
-    <rect width="1200" height="340" fill="url(#pontos)"/>
-    <circle r="230" fill="url(#orbe1)">
-      <animateMotion dur="18s" repeatCount="indefinite" path="M900,160 C980,110 1040,220 900,200 C800,185 820,120 900,160 Z"/>
+  <!-- Janela do editor ocupando o banner inteiro -->
+  <g clip-path="url(#janela)">
+    <rect width="1200" height="340" fill="#0a1222"/>
+    <rect y="56" width="1200" height="284" fill="url(#pontos)"/>
+    <circle r="240" fill="url(#orbe1)">
+      <animateMotion dur="18s" repeatCount="indefinite" path="M900,200 C1000,150 1060,260 920,240 C800,225 820,160 900,200 Z"/>
     </circle>
     <circle r="200" fill="url(#orbe2)">
-      <animateMotion dur="22s" repeatCount="indefinite" path="M260,300 C360,260 420,340 300,350 C200,360 180,320 260,300 Z"/>
+      <animateMotion dur="22s" repeatCount="indefinite" path="M230,300 C330,260 390,340 270,350 C170,360 150,320 230,300 Z"/>
     </circle>
-    <rect x="-300" y="338" width="300" height="2" fill="url(#varredura)">
-      <animate attributeName="x" from="-300" to="1200" dur="5s" repeatCount="indefinite"/>
-    </rect>
+
+    <!-- Barra de título -->
+    <rect width="1200" height="56" fill="#101b31"/>
+    <line x1="0" y1="56" x2="1200" y2="56" stroke="#38bdf8" stroke-opacity="0.18"/>
+    <circle cx="34" cy="28" r="8" fill="#f87171"/>
+    <circle cx="60" cy="28" r="8" fill="#fbbf24"/>
+    <circle cx="86" cy="28" r="8" fill="#34d399"/>
+    <text x="600" y="34" class="mono" fill="#64748b" font-size="15" text-anchor="middle">Program.cs</text>
+
+    <!-- Divisória e números de linha -->
+    <line x1="536" y1="56" x2="536" y2="340" stroke="#38bdf8" stroke-opacity="0.12"/>
+    <g class="mono" font-size="15" fill="#334155" text-anchor="end">
+      <text x="572" y="114">1</text><text x="572" y="144">2</text><text x="572" y="174">3</text>
+      <text x="572" y="204">4</text><text x="572" y="234">5</text><text x="572" y="264">6</text>
+      <text x="572" y="294">7</text>
+    </g>
 
     <!-- Lado esquerdo -->
-    <text x="64" y="78" class="mono entra" fill="#7dd3fc" font-size="15" letter-spacing="2.5" style="animation-delay:.1s">&lt;/&gt; DESENVOLVEDOR .NET</text>
-    <text x="62" y="132" class="sans entra" fill="#e6f4ff" font-size="38" font-weight="700" style="animation-delay:.25s">Transformo regras de negócio</text>
-    <text x="62" y="178" class="sans entra" fill="url(#destaque)" font-size="38" font-weight="700" style="animation-delay:.4s">em código fácil de manter.</text>
+    <text x="52" y="118" class="mono entra" fill="#7dd3fc" font-size="14" letter-spacing="2.5" style="animation-delay:.1s">&lt;/&gt; DESENVOLVEDOR .NET</text>
+    <text x="50" y="160" class="sans entra" fill="#e6f4ff" font-size="29" font-weight="700" style="animation-delay:.25s">Transformo regras de negócio</text>
+    <text x="50" y="196" class="sans entra" fill="url(#destaque)" font-size="29" font-weight="700" style="animation-delay:.4s">em código fácil de manter.</text>
 
-    <g class="mono entra" font-size="14" style="animation-delay:.6s">
-      <rect x="64" y="206" width="42" height="30" rx="8" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.45"/>
-      <text x="85" y="226" fill="#ddd6fe" text-anchor="middle">C#</text>
-      <rect x="116" y="206" width="84" height="30" rx="8" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.45"/>
-      <text x="158" y="226" fill="#ddd6fe" text-anchor="middle">ASP.NET</text>
-      <rect x="210" y="206" width="156" height="30" rx="8" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.45"/>
-      <text x="288" y="226" fill="#bae6fd" text-anchor="middle">Entity Framework</text>
-      <rect x="376" y="206" width="108" height="30" rx="8" fill="#f87171" fill-opacity="0.1" stroke="#f87171" stroke-opacity="0.45"/>
-      <text x="430" y="226" fill="#fecaca" text-anchor="middle">SQL Server</text>
+    <g class="mono entra" font-size="13" style="animation-delay:.6s">
+      <rect x="52" y="214" width="38" height="28" rx="7" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.45"/>
+      <text x="71" y="233" fill="#ddd6fe" text-anchor="middle">C#</text>
+      <rect x="98" y="214" width="76" height="28" rx="7" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.45"/>
+      <text x="136" y="233" fill="#ddd6fe" text-anchor="middle">ASP.NET</text>
+      <rect x="182" y="214" width="142" height="28" rx="7" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="253" y="233" fill="#bae6fd" text-anchor="middle">Entity Framework</text>
+      <rect x="332" y="214" width="98" height="28" rx="7" fill="#f87171" fill-opacity="0.1" stroke="#f87171" stroke-opacity="0.45"/>
+      <text x="381" y="233" fill="#fecaca" text-anchor="middle">SQL Server</text>
     </g>
 
     <g class="entra" style="animation-delay:.8s">
-      <rect x="64" y="270" width="236" height="38" rx="19" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.5"/>
-      <circle cx="86" cy="289" r="5" fill="#34d399" class="pulso"/>
-      <circle cx="86" cy="289" r="5" fill="#34d399"/>
-      <text x="100" y="295" class="sans" fill="#a7f3d0" font-size="15" font-weight="600">Disponível para remoto</text>
-      <text x="318" y="295" class="sans" fill="#64748b" font-size="15">Carinhanha, BA · Brasil</text>
+      <rect x="52" y="260" width="222" height="36" rx="18" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.5"/>
+      <circle cx="74" cy="278" r="5" fill="#34d399" class="pulso"/>
+      <circle cx="74" cy="278" r="5" fill="#34d399"/>
+      <text x="88" y="283" class="sans" fill="#a7f3d0" font-size="14.5" font-weight="600">Disponível para remoto</text>
     </g>
 
-    <!-- Lado direito: editor com o código sendo digitado -->
-    <g class="flutua">
-      <rect x="652" y="38" width="500" height="264" rx="14" fill="#0a1222" fill-opacity="0.92" stroke="#38bdf8" stroke-opacity="0.28"/>
-      <path d="M666 38 H1138 A14 14 0 0 1 1152 52 V76 H652 V52 A14 14 0 0 1 666 38 Z" fill="#101b31"/>
-      <circle cx="676" cy="57" r="6" fill="#f87171"/>
-      <circle cx="696" cy="57" r="6" fill="#fbbf24"/>
-      <circle cx="716" cy="57" r="6" fill="#34d399"/>
-      <text x="902" y="62" class="mono" fill="#64748b" font-size="13" text-anchor="middle">Program.cs</text>
-
-      <g class="mono" font-size="16">
-        <text x="680" y="116" clip-path="url(#d1)"><tspan fill="#c084fc">var</tspan> <tspan fill="#e2e8f0">dev</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#c084fc">new</tspan> <tspan fill="#7dd3fc">Desenvolvedor</tspan></text>
-        <text x="680" y="142" clip-path="url(#d2)" fill="#94a3b8">{</text>
-        <text x="708" y="168" clip-path="url(#d3)"><tspan fill="#e2e8f0">Stack</tspan>  <tspan fill="#94a3b8">= [</tspan><tspan fill="#fcd34d">"C#"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">".NET"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">"SQL Server"</tspan><tspan fill="#94a3b8">],</tspan></text>
-        <text x="708" y="194" clip-path="url(#d4)"><tspan fill="#e2e8f0">Foco</tspan>   <tspan fill="#94a3b8">=</tspan> <tspan fill="#fcd34d">"regras de negócio"</tspan><tspan fill="#94a3b8">,</tspan></text>
-        <text x="708" y="220" clip-path="url(#d5)"><tspan fill="#e2e8f0">Remoto</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#34d399">true</tspan></text>
-        <text x="680" y="246" clip-path="url(#d6)" fill="#94a3b8">};</text>
-        <text x="680" y="272" clip-path="url(#d7)"><tspan fill="#e2e8f0">dev</tspan><tspan fill="#94a3b8">.</tspan><tspan fill="#7dd3fc">Entregar</tspan><tspan fill="#94a3b8">();</tspan><tspan fill="#38bdf8" class="cursor">▌</tspan></text>
-      </g>
-      <text x="1132" y="272" class="mono ok" fill="#34d399" font-size="13" text-anchor="end">✔ build succeeded</text>
+    <!-- Lado direito: código sendo digitado -->
+    <g class="mono" font-size="20">
+      <text x="592" y="114" clip-path="url(#d1)"><tspan fill="#c084fc">var</tspan> <tspan fill="#e2e8f0">dev</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#c084fc">new</tspan> <tspan fill="#7dd3fc">Desenvolvedor</tspan></text>
+      <text x="592" y="144" clip-path="url(#d2)" fill="#94a3b8">{</text>
+      <text x="628" y="174" clip-path="url(#d3)"><tspan fill="#e2e8f0">Stack</tspan>  <tspan fill="#94a3b8">= [</tspan><tspan fill="#fcd34d">"C#"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">".NET"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">"SQL Server"</tspan><tspan fill="#94a3b8">],</tspan></text>
+      <text x="628" y="204" clip-path="url(#d4)"><tspan fill="#e2e8f0">Foco</tspan>   <tspan fill="#94a3b8">=</tspan> <tspan fill="#fcd34d">"regras de negócio"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="628" y="234" clip-path="url(#d5)"><tspan fill="#e2e8f0">Remoto</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#34d399">true</tspan></text>
+      <text x="592" y="264" clip-path="url(#d6)" fill="#94a3b8">};</text>
+      <text x="592" y="294" clip-path="url(#d7)"><tspan fill="#e2e8f0">dev</tspan><tspan fill="#94a3b8">.</tspan><tspan fill="#7dd3fc">Entregar</tspan><tspan fill="#94a3b8">();</tspan><tspan fill="#38bdf8" class="cursor">▌</tspan></text>
     </g>
+    <text x="1166" y="294" class="mono ok" fill="#34d399" font-size="15" text-anchor="end">✔ build succeeded</text>
+
+    <rect x="-300" y="337" width="300" height="2" fill="url(#varredura)">
+      <animate attributeName="x" from="-300" to="1200" dur="5s" repeatCount="indefinite"/>
+    </rect>
   </g>
+  <!-- Borda da janela -->
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.5"/>
 </svg>
