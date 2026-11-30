@@ -3,63 +3,31 @@
 </p>
 
 <p align="center">
-  <a href="mailto:soaresfilipe926@gmail.com"><img src="https://img.shields.io/badge/E--mail-soaresfilipe926%40gmail.com-0b1324?style=for-the-badge&logo=gmail&logoColor=white&labelColor=155a7d" alt="E-mail"></a>
-  <img src="https://img.shields.io/badge/Remoto-dispon%C3%ADvel-0b1324?style=for-the-badge&labelColor=0f766e" alt="Disponível para trabalho remoto">
-  <img src="https://img.shields.io/badge/Local-Carinhanha%2C%20BA-0b1324?style=for-the-badge&labelColor=334155" alt="Carinhanha, BA">
+  <a href="mailto:soaresfilipe926@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <img src="https://img.shields.io/badge/Dispon%C3%ADvel%20para%20remoto-0f766e?style=flat" alt="Disponível para remoto">
+  <img src="https://img.shields.io/badge/Carinhanha%2C%20BA-334155?style=flat" alt="Carinhanha, BA">
 </p>
 
-##  Sobre mim
+## Sobre mim
 
-Sou desenvolvedor **.NET**, formado em **Análise e Desenvolvimento de Sistemas**. Trabalho no desenvolvimento e na manutenção de um **sistema corporativo de saúde ocupacional e RH**, com C#, ASP.NET, Entity Framework e SQL Server.
-
-Gosto de pegar uma regra de negócio confusa, entender de verdade o que ela pede e transformar isso em código **confiável e fácil de manter** — seja numa funcionalidade nova ou num sistema legado que precisa de cuidado.
-
-##  O que faço hoje
-
-**Desenvolvedor .NET** · Autônomo · *jul/2025 – atual*<br>
-Sistema corporativo de saúde ocupacional e RH
-
--  Desenvolvo funcionalidades de **ponta a ponta**: banco de dados, regras de negócio e interface.
--  Criei o **módulo de cadastro de médicos**, com consulta à base do **CFM**, ações em lote e **log de auditoria**.
--  Implemento regras de negócio e filtros nos módulos de **atestados, exames, CIPA e eSocial**.
--  Faço ajustes em **API de integração** e em **microsserviço .NET**.
--  Investigo e corrijo bugs, com entregas via **pull request** e validação junto ao **QA**.
-
-##  Tecnologias
+- Desenvolvedor **.NET** em um **sistema corporativo de saúde ocupacional e RH**
+- Funcionalidades de ponta a ponta: **banco de dados, regras de negócio e interface**
+- Manutenção de **sistemas legados**, correção de bugs e entregas via **pull request** com o QA
+- Formado em **Análise e Desenvolvimento de Sistemas** (2023 – 2025)
 
 <p align="center">
-  <img src="assets/stack.svg" alt="Back-end: C#, .NET, ASP.NET Core, ASP.NET WebForms, Entity Framework, arquitetura em camadas. Banco de dados: SQL Server, T-SQL, modelagem relacional. Front-end: JavaScript, jQuery, HTML, CSS. Integração: APIs REST, Web Services ASMX, microsserviços .NET. Ferramentas: Git, Azure DevOps, pull requests, Visual Studio." width="100%">
-</p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=FilipeSantss&show_icons=true&locale=pt-br&count_private=true&custom_title=Estat%C3%ADsticas%20no%20GitHub&bg_color=0d2236&title_color=e6f4ff&icon_color=7dd3fc&text_color=cbd5e1&ring_color=7dd3fc&border_color=1f6f99&border_radius=8" alt="Estatísticas do Filipe no GitHub"></p>
 
-##  Projetos
+#### Tecnologias com que trabalho
 
-> Em breve: estou preparando projetos públicos para mostrar aqui. 🔨
-
-<!--
-  Quando tiver projetos públicos, troque o bloco acima por uma tabela assim:
-
-| Projeto | O que é | Tecnologias |
-|---|---|---|
-| [nome-do-repo](https://github.com/FilipeSantss/nome-do-repo) | Uma frase sobre o problema que ele resolve | C#, ASP.NET Core, SQL Server |
-
-  E fixe esses repositórios no perfil (Customize your pins).
--->
-
-## 🎓 Formação
-
-**Tecnologia em Análise e Desenvolvimento de Sistemas** · 2023 – 2025<br>
-Universidade Pitágoras Unopar Anhanguera · Guanambi, BA
-
-##  Como eu trabalho
-
-- Manutenção de **sistemas legados** sem medo
-- Investigação de bugs até achar a **causa**, não só o sintoma
-- **Arquitetura em camadas** e código organizado
-- Interpretação de **regras de negócio** junto com produto
-- Parceria com **QA** para entregar com confiança
-
----
-
-<p align="center">
-  <sub>Português nativo · Inglês básico (em estudo) · Aberto a oportunidades remotas</sub>
-</p>
+![C#](https://img.shields.io/badge/C%23-68217A?style=flat)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-5C2D91?style=flat&logo=dotnet&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity%20Framework-6D3FC0?style=flat)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat)
