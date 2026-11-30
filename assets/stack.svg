@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" role="img" aria-label="Tecnologias: C#, .NET, ASP.NET Core, ASP.NET WebForms, Entity Framework, Arquitetura em camadas; SQL Server, T-SQL, Modelagem relacional; JavaScript, jQuery, HTML, CSS; APIs REST, Web Services ASMX, Microsserviços .NET; Git, Azure DevOps, Pull Requests, Visual Studio">
+  <title>Tecnologias que uso</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .entra { opacity: 0; animation: entra .6s ease-out forwards; }
+    @keyframes entra { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .entra { animation: none; opacity: 1; } }
+  </style>
+  <rect width="1200" height="332" rx="18" fill="#0b1324"/>
+  <rect x="0.5" y="0.5" width="1199" height="331" rx="18" fill="none" stroke="#38bdf8" stroke-opacity="0.18"/>
+  <g class="entra" style="animation-delay:0.15s">
+    <rect x="40" y="42" width="4" height="24" rx="2" fill="#a78bfa"/>
+    <text x="58" y="60" class="sans" fill="#e2e8f0" font-size="17" font-weight="600">Back-end</text>
+    <rect x="250" y="34" width="52" height="40" rx="10" fill="#a78bfa" fill-opacity="0.09" stroke="#a78bfa" stroke-opacity="0.4"/>
+    <text x="276" y="60" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">C#</text>
+    <rect x="314" y="34" width="70" height="40" rx="10" fill="#a78bfa" fill-opacity="0.09" stroke="#a78bfa" stroke-opacity="0.4"/>
+    <text x="349" y="60" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">.NET</text>
+    <rect x="396" y="34" width="142" height="40" rx="10" fill="#a78bfa" fill-opacity="0.09" stroke="#a78bfa" stroke-opacity="0.4"/>
+    <text x="467" y="60" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">ASP.NET Core</text>
+    <rect x="550" y="34" width="177" height="40" rx="10" fill="#a78bfa" fill-opacity="0.09" stroke="#a78bfa" stroke-opacity="0.4"/>
+    <text x="638.5" y="60" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">ASP.NET WebForms</text>
+    <rect x="739" y="34" width="177" height="40" rx="10" fill="#a78bfa" fill-opacity="0.09" stroke="#a78bfa" stroke-opacity="0.4"/>
+    <text x="827.5" y="60" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">Entity Framework</text>
+    <rect x="928" y="34" width="231" height="40" rx="10" fill="#a78bfa" fill-opacity="0.09" stroke="#a78bfa" stroke-opacity="0.4"/>
+    <text x="1043.5" y="60" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">Arquitetura em camadas</text>
+  </g>
+  <g class="entra" style="animation-delay:0.30s">
+    <rect x="40" y="98" width="4" height="24" rx="2" fill="#38bdf8"/>
+    <text x="58" y="116" class="sans" fill="#e2e8f0" font-size="17" font-weight="600">Banco de dados</text>
+    <rect x="250" y="90" width="124" height="40" rx="10" fill="#38bdf8" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="312" y="116" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">SQL Server</text>
+    <rect x="386" y="90" width="79" height="40" rx="10" fill="#38bdf8" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="425.5" y="116" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">T-SQL</text>
+    <rect x="477" y="90" width="213" height="40" rx="10" fill="#38bdf8" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="583.5" y="116" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">Modelagem relacional</text>
+  </g>
+  <g class="entra" style="animation-delay:0.45s">
+    <rect x="40" y="154" width="4" height="24" rx="2" fill="#fbbf24"/>
+    <text x="58" y="172" class="sans" fill="#e2e8f0" font-size="17" font-weight="600">Front-end</text>
+    <rect x="250" y="146" width="124" height="40" rx="10" fill="#fbbf24" fill-opacity="0.09" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <text x="312" y="172" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">JavaScript</text>
+    <rect x="386" y="146" width="88" height="40" rx="10" fill="#fbbf24" fill-opacity="0.09" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <text x="430" y="172" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">jQuery</text>
+    <rect x="486" y="146" width="70" height="40" rx="10" fill="#fbbf24" fill-opacity="0.09" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <text x="521" y="172" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">HTML</text>
+    <rect x="568" y="146" width="61" height="40" rx="10" fill="#fbbf24" fill-opacity="0.09" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <text x="598.5" y="172" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">CSS</text>
+  </g>
+  <g class="entra" style="animation-delay:0.60s">
+    <rect x="40" y="210" width="4" height="24" rx="2" fill="#34d399"/>
+    <text x="58" y="228" class="sans" fill="#e2e8f0" font-size="17" font-weight="600">Integração</text>
+    <rect x="250" y="202" width="115" height="40" rx="10" fill="#34d399" fill-opacity="0.09" stroke="#34d399" stroke-opacity="0.4"/>
+    <text x="307.5" y="228" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">APIs REST</text>
+    <rect x="377" y="202" width="186" height="40" rx="10" fill="#34d399" fill-opacity="0.09" stroke="#34d399" stroke-opacity="0.4"/>
+    <text x="470" y="228" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">Web Services ASMX</text>
+    <rect x="575" y="202" width="204" height="40" rx="10" fill="#34d399" fill-opacity="0.09" stroke="#34d399" stroke-opacity="0.4"/>
+    <text x="677" y="228" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">Microsserviços .NET</text>
+  </g>
+  <g class="entra" style="animation-delay:0.75s">
+    <rect x="40" y="266" width="4" height="24" rx="2" fill="#f472b6"/>
+    <text x="58" y="284" class="sans" fill="#e2e8f0" font-size="17" font-weight="600">Ferramentas</text>
+    <rect x="250" y="258" width="61" height="40" rx="10" fill="#f472b6" fill-opacity="0.09" stroke="#f472b6" stroke-opacity="0.4"/>
+    <text x="280.5" y="284" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">Git</text>
+    <rect x="323" y="258" width="142" height="40" rx="10" fill="#f472b6" fill-opacity="0.09" stroke="#f472b6" stroke-opacity="0.4"/>
+    <text x="394" y="284" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">Azure DevOps</text>
+    <rect x="477" y="258" width="150" height="40" rx="10" fill="#f472b6" fill-opacity="0.09" stroke="#f472b6" stroke-opacity="0.4"/>
+    <text x="552" y="284" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">Pull Requests</text>
+    <rect x="639" y="258" width="150" height="40" rx="10" fill="#f472b6" fill-opacity="0.09" stroke="#f472b6" stroke-opacity="0.4"/>
+    <text x="714" y="284" class="mono" fill="#e2e8f0" font-size="16" text-anchor="middle">Visual Studio</text>
+  </g>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Filipe Santos — Desenvolvedor .NET">
+  <title>Filipe Santos — Desenvolvedor .NET</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1020"/>
+      <stop offset="0.55" stop-color="#0d2236"/>
+      <stop offset="1" stop-color="#12354f"/>
+    </linearGradient>
+    <linearGradient id="nome" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6f4ff"/>
+      <stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grade" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <clipPath id="borda"><rect width="1200" height="340" rx="18"/></clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace; }
+      .entra { opacity: 0; animation: entra .7s ease-out forwards; }
+      .l { opacity: 0; animation: linha .35s ease-out forwards; }
+      .cursor { animation: pisca 1s steps(1) infinite; }
+      .pulso { transform-origin: 88px 254px; animation: pulso 2s ease-out infinite; }
+      .flutua { animation: flutua 8s ease-in-out infinite; }
+      @keyframes entra { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes linha { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+      @keyframes pisca { 50% { opacity: 0; } }
+      @keyframes pulso { 0% { transform: scale(1); opacity: .6; } 100% { transform: scale(2.6); opacity: 0; } }
+      @keyframes flutua { 50% { transform: translateY(-8px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .entra, .l { animation: none; opacity: 1; }
+        .cursor, .pulso, .flutua { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#borda)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grade)"/>
+    <circle cx="930" cy="170" r="260" fill="url(#brilho)"/>
+
+    <!-- Lado esquerdo: apresentação -->
+    <text x="72" y="96" class="sans entra" fill="#7dd3fc" font-size="20" letter-spacing="3" style="animation-delay:.1s">OLÁ, EU SOU</text>
+    <text x="70" y="160" class="sans entra" fill="url(#nome)" font-size="62" font-weight="700" style="animation-delay:.25s">Filipe Santos</text>
+    <text x="72" y="204" class="sans entra" fill="#cbd5e1" font-size="26" style="animation-delay:.45s">Desenvolvedor <tspan fill="#a78bfa" font-weight="600">.NET</tspan> · C# · SQL Server</text>
+
+    <g class="entra" style="animation-delay:.7s">
+      <rect x="72" y="234" width="300" height="40" rx="20" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.45"/>
+      <circle cx="88" cy="254" r="5" fill="#34d399" class="pulso"/>
+      <circle cx="88" cy="254" r="5" fill="#34d399"/>
+      <text x="102" y="260" class="sans" fill="#a7f3d0" font-size="16" font-weight="600">Disponível para trabalho remoto</text>
+    </g>
+    <text x="72" y="306" class="sans entra" fill="#64748b" font-size="15" style="animation-delay:.85s">Carinhanha, BA · Brasil</text>
+
+    <!-- Lado direito: cartão de código -->
+    <g class="flutua">
+      <rect x="660" y="46" width="480" height="248" rx="14" fill="#0b1324" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.25"/>
+      <rect x="660" y="46" width="480" height="38" rx="14" fill="#111c33"/>
+      <rect x="660" y="70" width="480" height="14" fill="#111c33"/>
+      <circle cx="684" cy="65" r="6" fill="#f87171"/>
+      <circle cx="704" cy="65" r="6" fill="#fbbf24"/>
+      <circle cx="724" cy="65" r="6" fill="#34d399"/>
+      <text x="900" y="70" class="mono" fill="#64748b" font-size="13" text-anchor="middle">Filipe.cs</text>
+
+      <g class="mono" font-size="16">
+        <text x="684" y="118" class="l" style="animation-delay:1.0s"><tspan fill="#c084fc">public class</tspan> <tspan fill="#7dd3fc">Filipe</tspan> <tspan fill="#94a3b8">:</tspan> <tspan fill="#7dd3fc">Desenvolvedor</tspan></text>
+        <text x="684" y="144" class="l" fill="#94a3b8" style="animation-delay:1.25s">{</text>
+        <text x="712" y="170" class="l" style="animation-delay:1.5s"><tspan fill="#c084fc">string</tspan> <tspan fill="#e2e8f0">Stack</tspan> <tspan fill="#94a3b8">=&gt;</tspan> <tspan fill="#fcd34d">"C# · .NET · SQL"</tspan><tspan fill="#94a3b8">;</tspan></text>
+        <text x="712" y="196" class="l" style="animation-delay:1.75s"><tspan fill="#c084fc">string</tspan> <tspan fill="#e2e8f0">Foco</tspan> <tspan fill="#94a3b8">=&gt;</tspan> <tspan fill="#fcd34d">"código fácil de manter"</tspan><tspan fill="#94a3b8">;</tspan></text>
+        <text x="712" y="222" class="l" style="animation-delay:2.0s"><tspan fill="#c084fc">bool</tspan> <tspan fill="#e2e8f0">Remoto</tspan> <tspan fill="#94a3b8">=&gt;</tspan> <tspan fill="#34d399">true</tspan><tspan fill="#94a3b8">;</tspan></text>
+        <text x="684" y="248" class="l" fill="#94a3b8" style="animation-delay:2.25s">}</text>
+        <rect x="698" y="234" width="9" height="18" fill="#38bdf8" class="cursor"/>
+      </g>
+      <text x="684" y="276" class="mono l" fill="#475569" font-size="13" style="animation-delay:2.5s">// build succeeded · 0 warnings · 0 errors</text>
+    </g>
+  </g>
+</svg>
