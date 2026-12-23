@@ -75,11 +75,14 @@
         <!-- Lado direito: código sendo digitado -->
    
     <!-- Divisória e números de linha -->
-   <!--  <line x1="536" y1="56" x2="536" y2="340" stroke="#38bdf8" stroke-opacity="0.12"/>
     <g class="mono" font-size="15" fill="#334155" text-anchor="end">
-      <text x="572" y="114">1</text><text x="572" y="144">2</text><text x="572" y="174">2</text>
-      <text x="572" y="204">4</text><text x="572" y="234">5</text><text x="572" y="264">6</text>
-      <text x="572" y="294">7</text>
+      <text x="592" y="114" clip-path="url(#d1)"><tspan fill="#c084fc">var</tspan> <tspan fill="#e2e8f0">dev</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#c084fc">new</tspan> <tspan fill="#7dd3fc">Desenvolvedor</tspan></text>
+      <text x="592" y="144" clip-path="url(#d2)" fill="#94a3b8">{</text>
+      <text x="628" y="174" clip-path="url(#d3)"><tspan fill="#e2e8f0">Stack</tspan>  <tspan fill="#94a3b8">= [</tspan><tspan fill="#fcd34d">"C#"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">".NET"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">"SQL Server"</tspan><tspan fill="#94a3b8">],</tspan></text>
+      <text x="628" y="204" clip-path="url(#d4)"><tspan fill="#e2e8f0">Foco</tspan>   <tspan fill="#94a3b8">=</tspan> <tspan fill="#fcd34d">"regras de negócio"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="628" y="234" clip-path="url(#d5)"><tspan fill="#e2e8f0">Remoto</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#34d399">true</tspan></text>
+      <text x="592" y="264" clip-path="url(#d6)" fill="#94a3b8">};</text>
+      <text x="592" y="294" clip-path="url(#d7)"><tspan fill="#e2e8f0">dev</tspan><tspan fill="#94a3b8">.</tspan><tspan fill="#7dd3fc">Entregar</tspan><tspan fill="#94a3b8">();</tspan><tspan fill="#38bdf8" class="cursor">▌</tspan></text>
     </g> -->
 
     <!-- Lado esquerdo -->
@@ -88,16 +91,7 @@
     <g class="mono entra" font-size="13" style="animation-delay:.6s">
      
     </g>-->
-   
-    <g class="mono entra" font-size="20">
-      <text x="592" y="114" clip-path="url(#d1)"><tspan fill="#c084fc">var</tspan> <tspan fill="#e2e8f0">dev</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#c084fc">new</tspan> <tspan fill="#7dd3fc">Desenvolvedor</tspan></text>
-      <text x="592" y="144" clip-path="url(#d2)" fill="#94a3b8">{</text>
-      <text x="628" y="174" clip-path="url(#d3)"><tspan fill="#e2e8f0">Stack</tspan>  <tspan fill="#94a3b8">= [</tspan><tspan fill="#fcd34d">"C#"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">".NET"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">"SQL Server"</tspan><tspan fill="#94a3b8">],</tspan></text>
-      <text x="628" y="204" clip-path="url(#d4)"><tspan fill="#e2e8f0">Foco</tspan>   <tspan fill="#94a3b8">=</tspan> <tspan fill="#fcd34d">"regras de negócio"</tspan><tspan fill="#94a3b8">,</tspan></text>
-      <text x="628" y="234" clip-path="url(#d5)"><tspan fill="#e2e8f0">Remoto</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#34d399">true</tspan></text>
-      <text x="592" y="264" clip-path="url(#d6)" fill="#94a3b8">};</text>
-      <text x="592" y="294" clip-path="url(#d7)"><tspan fill="#e2e8f0">dev</tspan><tspan fill="#94a3b8">.</tspan><tspan fill="#7dd3fc">Entregar</tspan><tspan fill="#94a3b8">();</tspan><tspan fill="#38bdf8" class="cursor">▌</tspan></text>
-    </g>
+
     <text x="1166" y="294" class="mono ok" fill="#34d399" font-size="15" text-anchor="end">✔ build succeeded</text>
 
     <rect x="-300" y="337" width="300" height="2" fill="url(#varredura)">
