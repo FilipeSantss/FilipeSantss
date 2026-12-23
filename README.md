@@ -2,10 +2,6 @@
   <img src="assets/banner.svg" alt="Filipe Santos — Desenvolvedor .NET · C# · SQL Server" width="100%">
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/filipe-santos-6a3643292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"></a>
-</p>
-
 ## Sobre mim
 
 - Desenvolvedor **.NET** em um **sistema corporativo de saúde ocupacional e RH**
