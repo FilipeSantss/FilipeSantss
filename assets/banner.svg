@@ -82,8 +82,6 @@
 
     <!-- Lado esquerdo -->
     <text x="52" y="118" class="mono entra" fill="#7dd3fc" font-size="14" letter-spacing="2.5" style="animation-delay:.1s">&lt;/&gt; DESENVOLVEDOR .NET</text>
-    <text x="50" y="160" class="sans entra" fill="#e6f4ff" font-size="29" font-weight="700" style="animation-delay:.25s">Transformo regras de negócio</text>
-    <text x="50" y="196" class="sans entra" fill="url(#destaque)" font-size="29" font-weight="700" style="animation-delay:.4s">em código fácil de manter.</text>
 
     <g class="mono entra" font-size="13" style="animation-delay:.6s">
       <rect x="52" y="214" width="38" height="28" rx="7" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.45"/>
