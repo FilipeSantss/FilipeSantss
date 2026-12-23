@@ -12,7 +12,7 @@
 - Desenvolvedor **.NET** em um **sistema corporativo de saúde ocupacional e RH**
 - Funcionalidades de ponta a ponta: **banco de dados, regras de negócio e interface**
 - Manutenção de **sistemas legados**, correção de bugs e entregas via **pull request** com o QA
-- Formado em **Análise e Desenvolvimento de Sistemas** (2023 – 2025)
+- Formado em **Análise e Desenvolvimento de Sistemas**
 
 #### Tecnologias com que trabalho
 
