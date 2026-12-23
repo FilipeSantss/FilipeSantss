@@ -108,16 +108,12 @@
       <text x="253" y="233" fill="#bae6fd" text-anchor="middle">Entity Framework</text>
       <rect x="332" y="214" width="98" height="28" rx="7" fill="#f87171" fill-opacity="0.1" stroke="#f87171" stroke-opacity="0.45"/>
       <text x="381" y="233" fill="#fecaca" text-anchor="middle">SQL Server</text>
-    </g>
-
-    <g class="entra" style="animation-delay:.8s">
-      <rect x="52" y="260" width="222" height="36" rx="18" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.5"/>
-      <circle cx="74" cy="278" r="5" fill="#34d399" class="pulso"/>
-      <circle cx="74" cy="278" r="5" fill="#34d399"/>
-      <text x="88" y="283" class="sans" fill="#a7f3d0" font-size="14.5" font-weight="600">Disponível para remoto</text>
     </g>-->
 
-
+    <g class="entra" style="animation-delay:.8s">     
+      <text x="88" y="283" class="sans" fill="#a7f3d0" font-size="14.5" font-weight="600">Disponível para remoto</text>
+    </g>
+  
   <!-- Borda da janela -->
   <rect x="1" y="1" width="1198" height="338" rx="16" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.5"/>
 </svg>
