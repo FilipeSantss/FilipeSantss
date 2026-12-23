@@ -81,7 +81,7 @@
     </g>
 
     <!-- Lado esquerdo -->
-    <text x="52" y="118" class="mono entra" fill="#7dd3fc" font-size="14" letter-spacing="2.5" style="animation-delay:.1s">&lt;/&gt; DESENVOLVEDOR .NET</text>
+   <!--  <text x="52" y="118" class="mono entra" fill="#7dd3fc" font-size="14" letter-spacing="2.5" style="animation-delay:.1s">&lt;/&gt; DESENVOLVEDOR .NET</text>
 
     <g class="mono entra" font-size="13" style="animation-delay:.6s">
       <rect x="52" y="214" width="38" height="28" rx="7" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.45"/>
@@ -99,7 +99,7 @@
       <circle cx="74" cy="278" r="5" fill="#34d399" class="pulso"/>
       <circle cx="74" cy="278" r="5" fill="#34d399"/>
       <text x="88" y="283" class="sans" fill="#a7f3d0" font-size="14.5" font-weight="600">Disponível para remoto</text>
-    </g>
+    </g>-->
 
     <!-- Lado direito: código sendo digitado -->
     <g class="mono" font-size="20">
