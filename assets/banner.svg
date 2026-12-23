@@ -96,7 +96,7 @@
       <text x="381" y="233" fill="#fecaca" text-anchor="middle">SQL Server</text>
     </g>-->
    
-    <g class="mono" font-size="20">
+    <g class="entra" font-size="20">
       <text x="592" y="114" clip-path="url(#d1)"><tspan fill="#c084fc">var</tspan> <tspan fill="#e2e8f0">dev</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#c084fc">new</tspan> <tspan fill="#7dd3fc">Desenvolvedor</tspan></text>
       <text x="592" y="144" clip-path="url(#d2)" fill="#94a3b8">{</text>
       <text x="628" y="174" clip-path="url(#d3)"><tspan fill="#e2e8f0">Stack</tspan>  <tspan fill="#94a3b8">= [</tspan><tspan fill="#fcd34d">"C#"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">".NET"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">"SQL Server"</tspan><tspan fill="#94a3b8">],</tspan></text>
