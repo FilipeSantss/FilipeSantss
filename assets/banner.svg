@@ -75,7 +75,7 @@
     <!-- Divisória e números de linha -->
     <line x1="536" y1="56" x2="536" y2="340" stroke="#38bdf8" stroke-opacity="0.12"/>
     <g class="mono" font-size="15" fill="#334155" text-anchor="end">
-      <text x="572" y="114">1</text><text x="572" y="144">2</text><text x="572" y="174">3</text>
+      <text x="572" y="114">1</text><text x="572" y="144">2</text><text x="572" y="174">2</text>
       <text x="572" y="204">4</text><text x="572" y="234">5</text><text x="572" y="264">6</text>
       <text x="572" y="294">7</text>
     </g>
