@@ -4,14 +4,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/filipe-santos-6a3643292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Dispon%C3%ADvel%20para%20remoto-0f766e?style=flat" alt="Disponível para remoto">  
 </p>
 
 ## Sobre mim
 
 - Desenvolvedor **.NET** em um **sistema corporativo de saúde ocupacional e RH**
 - Funcionalidades de ponta a ponta: **banco de dados, regras de negócio e interface**
-- Manutenção de **sistemas legados**, correção de bugs e entregas via **pull request** com o QA
+- Manutenção de **sistemas legados**, correção de bugs e entregas com o QA
 - Formado em **Análise e Desenvolvimento de Sistemas**
 
 #### Tecnologias com que trabalho
